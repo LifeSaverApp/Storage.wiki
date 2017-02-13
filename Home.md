@@ -120,3 +120,14 @@ e.g:
    "quoteAuthor":"Pearl Buck"
 }
 ```
+
+### 7. GET /introsde/storage/getPicUrl
+
+Fetches link of a recent photo of athletes from Instagram API and uses JSON.
+
+[Try](http://10.218.200.214:5900/introsde/storage/getPicMotivation)
+
+Response e.g:
+```
+{"picture_url":"https://scontent.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/15875755_1280421115314165_1545132837131255808_n.jpg?ig_cache_key=MTQxOTYwNDg3OTkwMjkzMDc2Nw%3D%3D.2"}
+```
